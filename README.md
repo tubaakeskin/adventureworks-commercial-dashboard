@@ -35,23 +35,7 @@ I built this project to demonstrate how I think about commercial data as a busin
 - **Python** — data wrangling and modeling
 - **Streamlit** — multipage web application framework
 - **Plotly Express & Graph Objects** — interactive financial visualizations
-- **Pandas & NumPy** — data integration and statistical calculations
-
----
-
-## 💻 Local Setup
-
-Clone the repository and install dependencies:
-
-```bash
-git clone https://github.com/tubaakeskin/adventureworks-commercial-dashboard.git
-cd adventureworks-commercial-dashboard
-pip install -r requirements.txt
-streamlit run app.py
-```
-
-The app will open at `http://localhost:8501`.
-
+- **Pandas & NumPy** — data integration and statistical 
 ---
 
 ## 🔭 Roadmap
